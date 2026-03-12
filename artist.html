@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Artist Login - MusicHub</title>
+<style>
+body{
+  font-family:'Montserrat', sans-serif;
+  background:linear-gradient(120deg,#1e3c72,#2a5298);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  margin:0;
+  color:white;
+}
+.container{
+  background: rgba(0,0,0,0.4);
+  padding:40px;
+  border-radius:20px;
+  width:350px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.5);
+}
+h2{text-align:center;margin-bottom:20px;}
+input, button{
+  width:100%;
+  padding:10px;
+  margin:10px 0;
+  border-radius:8px;
+  border:none;
+}
+button{
+  background:#f59e0b;
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+button:hover{
+  background:#d97706;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Artist Login</h2>
+  <input type="text" id="artistUser" placeholder="Username">
+  <input type="password" id="artistPass" placeholder="Password">
+  <button onclick="loginArtist()">Login</button>
+</div>
+
+<script>
+// Predefined artist accounts
+const artists = [
+  { username: "artist1", password: "artist123" },
+  { username: "artist2", password: "music456" },
+  { username: "artist3", password: "sound789" }
+];
+
+function loginArtist(){
+  const user = document.getElementById("artistUser").value;
+  const pass = document.getElementById("artistPass").value;
+
+  const found = artists.find(a => a.username === user && a.password === pass);
+  if(found){
+    alert(`Welcome Artist: ${found.username}!`);
+  } else {
+    alert("Invalid artist credentials!");
+  }
+}
+</script>
+
+</body>
+</html>

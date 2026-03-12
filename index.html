@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎵 MusicHub</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+  body {
+    margin:0;
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(120deg,#1e3c72,#2a5298);
+    color:white;
+  }
+  header{
+    text-align:center;
+    padding:50px 20px;
+    background: rgba(0,0,0,0.3);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+  }
+  header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+  }
+  nav{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:20px;
+  }
+  nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    padding:10px 20px;
+    background: rgba(255,255,255,0.1);
+    border-radius:8px;
+    transition:0.3s;
+  }
+  nav a:hover{
+    background:white;
+    color:#2a5298;
+  }
+  .content{
+    padding:50px 20px;
+    text-align:center;
+  }
+  .content h2{
+    font-size:2rem;
+    margin-bottom:20px;
+  }
+  .cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+  }
+  .card{
+    background: rgba(255,255,255,0.1);
+    padding:20px;
+    width:200px;
+    border-radius:15px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    transition:0.3s;
+  }
+  .card:hover{
+    transform: scale(1.05);
+    background: rgba(255,255,255,0.2);
+  }
+  footer{
+    text-align:center;
+    padding:20px;
+    background: rgba(0,0,0,0.4);
+    margin-top:50px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🎵 MusicHub</h1>
+  <p>Discover and share amazing music</p>
+  <nav>
+    <a href="admin.html">Admin Login</a>
+    <a href="artist.html">Artist Login</a>
+  </nav>
+</header>
+
+<div class="content">
+  <h2>Featured Artists</h2>
+  <div class="cards">
+    <div class="card">Artist 1</div>
+    <div class="card">Artist 2</div>
+    <div class="card">Artist 3</div>
+    <div class="card">Artist 4</div>
+  </div>
+</div>
+
+<footer>
+  &copy; 2026 MusicHub. All rights reserved.
+</footer>
+
+</body>
+</html>
